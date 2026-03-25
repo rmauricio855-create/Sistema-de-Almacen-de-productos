@@ -1,0 +1,114 @@
+[
+    {
+        "Id_producto": 16,
+        "Producto": "Memoria RAM 16Gb",
+        "Tipo": "Entrada",
+        "Cantidad": 10,
+        "Fecha": "2026-03-23",
+        "Hora": "16:22:03"
+    },
+    {
+        "Id_producto": 15,
+        "Producto": "Monitor",
+        "Tipo": "Entrada",
+        "Cantidad": 20,
+        "Fecha": "2026-03-23",
+        "Hora": "16:22:15"
+    },
+    {
+        "Id_producto": 15,
+        "Producto": "Monitor",
+        "Tipo": "Salida",
+        "Cantidad": 5,
+        "Fecha": "2026-03-23",
+        "Hora": "16:22:25"
+    },
+    {
+        "Id_producto": 14,
+        "Producto": "Cargador USB-C",
+        "Tipo": "Salida",
+        "Cantidad": 5,
+        "Fecha": "2026-03-23",
+        "Hora": "16:22:53"
+    },
+    {
+        "Id_producto": 12,
+        "Producto": "Tablet Lenovo",
+        "Tipo": "Entrada",
+        "Cantidad": 15,
+        "Fecha": "2026-03-23",
+        "Hora": "16:32:26"
+    },
+    {
+        "Id_producto": 8,
+        "Producto": "Silla Gamer",
+        "Tipo": "Salida",
+        "Cantidad": 2,
+        "Fecha": "2026-03-23",
+        "Hora": "16:32:44"
+    },
+    {
+        "Id_producto": 4,
+        "Producto": "Monitor Samsung 24\"",
+        "Tipo": "Entrada",
+        "Cantidad": 2,
+        "Fecha": "2026-03-23",
+        "Hora": "16:33:09"
+    },
+    {
+        "Id_producto": 6,
+        "Producto": "Disco Duro 1TB",
+        "Tipo": "Salida",
+        "Cantidad": 7,
+        "Fecha": "2026-03-23",
+        "Hora": "16:33:23"
+    },
+    {
+        "Id_producto": 2,
+        "Producto": "Mouse Logitech",
+        "Tipo": "Entrada",
+        "Cantidad": 20,
+        "Fecha": "2026-03-23",
+        "Hora": "16:33:31"
+    },
+    {
+        "Id_producto": 10,
+        "Producto": "Impresora Epson",
+        "Tipo": "Entrada",
+        "Cantidad": 10,
+        "Fecha": "2026-03-23",
+        "Hora": "16:50:41"
+    },
+    {
+        "Id_producto": 15,
+        "Producto": "Monitor",
+        "Tipo": "Entrada",
+        "Cantidad": 30,
+        "Fecha": "2026-03-23",
+        "Hora": "16:50:51"
+    },
+    {
+        "Id_producto": 2,
+        "Producto": "Mouse Logitech",
+        "Tipo": "Salida",
+        "Cantidad": 30,
+        "Fecha": "2026-03-23",
+        "Hora": "16:51:03"
+    },
+    {
+        "Id_producto": 15,
+        "Producto": "Monitor",
+        "Tipo": "Salida",
+        "Cantidad": 15,
+        "Fecha": "2026-03-23",
+        "Hora": "18:14:33"
+    },
+    {
+        "Id_producto": 5,
+        "Producto": "Audífonos Sony",
+        "Tipo": "Entrada",
+        "Cantidad": 15,
+        "Fecha": "2026-03-23",
+        "Hora": "18:14:44"
+    }
+]
